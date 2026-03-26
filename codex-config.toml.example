@@ -1,0 +1,20 @@
+# Example Codex MCP config for todo-mcp.
+#
+# Put this in ~/.codex/config.toml or .codex/config.toml.
+
+[mcp_servers.todo]
+url = "https://todo.yourdomain.com/mcp"
+
+# Option 1: no auth
+# Leave as-is if AUTH_TOKEN is empty on the server.
+
+# Option 2: bearer token auth
+# Uncomment this and export TODO_MCP_TOKEN before starting Codex.
+# bearer_token_env_var = "TODO_MCP_TOKEN"
+
+# Option 3: custom headers
+# http_headers = { "X-Example" = "value" }
+
+# Optional tuning
+# startup_timeout_sec = 10
+# tool_timeout_sec = 60

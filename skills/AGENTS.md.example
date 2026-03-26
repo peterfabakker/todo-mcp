@@ -1,0 +1,17 @@
+Use the `todo` MCP server whenever the user asks about tasks, todos,
+reminders, action items, priorities, or what to work on next.
+
+The live todo MCP server is the source of truth. Do not answer from memory when
+the server can answer directly.
+
+Preferred tool mapping:
+
+- Add a task/reminder: `todo_add`
+- Show tasks or filter them: `todo_list`
+- Summarize workload: `todo_stats`
+- Edit or reopen a task: `todo_update`
+- Mark a task done: `todo_complete`
+- Delete a task: `todo_delete` only after confirmation
+
+If both built-in tools and the todo MCP could solve the request, prefer the
+todo MCP for anything about the user's own todo list.
